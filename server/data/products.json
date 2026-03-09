@@ -1,0 +1,26 @@
+[
+  {
+    "id": "f2d8b9b6-2d7b-4f2c-ae05-2c1f88d75c11",
+    "name": "Gas xám Petro",
+    "price": 350000,
+    "quantity": 91,
+    "createdAt": "2026-02-20T08:00:00.000Z",
+    "updatedAt": "2026-03-06T04:07:56.399Z"
+  },
+  {
+    "id": "c1a0d04d-3f10-4e8a-a6d4-4c173b690b12",
+    "name": "Gas xanh",
+    "price": 315000,
+    "quantity": 74,
+    "createdAt": "2026-02-21T09:10:00.000Z",
+    "updatedAt": "2026-03-06T04:01:02.142Z"
+  },
+  {
+    "id": "11f72a3f-3e86-4dc2-9a33-9e35f1c504a2",
+    "name": "Gas đỏ",
+    "price": 319000,
+    "quantity": 80,
+    "createdAt": "2026-02-21T10:30:00.000Z",
+    "updatedAt": "2026-02-26T06:47:05.172Z"
+  }
+]

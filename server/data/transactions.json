@@ -1,0 +1,182 @@
+[
+  {
+    "id": "64a804ae-b15f-40e6-88e8-9afb23f32504",
+    "customerId": "2f50f4cc-3923-4a91-8b01-9489f1fa0592",
+    "customerName": "Khách bán lẻ",
+    "customerPhone": "00000000",
+    "customerAddress": "Khách lẻ",
+    "staffId": "a1b2c3d4-1111-4aaa-8bbb-111111111111",
+    "staffName": "Nguyen Van Sale",
+    "staffPhone": "0901002003",
+    "note": "vbn sdvs",
+    "items": [
+      {
+        "productId": "f2d8b9b6-2d7b-4f2c-ae05-2c1f88d75c11",
+        "name": "Gas xám Petro",
+        "price": 350000,
+        "unitPrice": 350000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 350000
+      }
+    ],
+    "total": 350000,
+    "createdAt": "2026-03-06T04:07:56.401Z"
+  },
+  {
+    "id": "728ac02d-0447-4570-8d78-2354ce4e9d79",
+    "customerId": "abf92254-201a-4b14-a33e-2bcbc2ab4827",
+    "customerName": "Quý Phạm",
+    "customerPhone": "0944918586",
+    "customerAddress": "Chợ Cây Dừa - Bình Dương",
+    "staffId": "a1b2c3d4-1111-4aaa-8bbb-111111111111",
+    "staffName": "Nguyen Van Sale",
+    "staffPhone": "0901002003",
+    "note": "",
+    "items": [
+      {
+        "productId": "f2d8b9b6-2d7b-4f2c-ae05-2c1f88d75c11",
+        "name": "Gas xám Petro",
+        "price": 350000,
+        "unitPrice": 350000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 350000
+      },
+      {
+        "productId": "c1a0d04d-3f10-4e8a-a6d4-4c173b690b12",
+        "name": "Gas xanh",
+        "price": 315000,
+        "unitPrice": 315000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 315000
+      }
+    ],
+    "total": 665000,
+    "createdAt": "2026-03-06T04:01:02.144Z"
+  },
+  {
+    "id": "59847c90-1552-48dc-82e1-ebbdde5ca90d",
+    "customerId": "b5d0c6e2-1d1a-4c3f-8a1e-0c1c6fb7f111",
+    "customerName": "Nguyễn Văn An",
+    "customerPhone": "0912345678",
+    "customerAddress": "12 Nguyễn Trãi, Quận 1, TP.HCM",
+    "staffId": "a1b2c3d4-1111-4aaa-8bbb-111111111111",
+    "staffName": "Nguyen Van Sale",
+    "staffPhone": "0901002003",
+    "note": "Test nội dung",
+    "items": [
+      {
+        "productId": "c1a0d04d-3f10-4e8a-a6d4-4c173b690b12",
+        "name": "Gas xanh",
+        "price": 315000,
+        "unitPrice": 315000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 315000
+      }
+    ],
+    "total": 315000,
+    "createdAt": "2026-03-06T03:32:00.777Z"
+  },
+  {
+    "id": "9693eb4c-9fd2-43fd-b876-1836825a06a2",
+    "customerId": "abf92254-201a-4b14-a33e-2bcbc2ab4827",
+    "customerName": "Quý Phạm",
+    "customerPhone": "0944918586",
+    "customerAddress": "Chợ Cây Dừa - Bình Dương",
+    "staffId": "a1b2c3d4-2222-4aaa-8bbb-222222222222",
+    "staffName": "Tran Thi Cashier",
+    "staffPhone": "0904005006",
+    "note": "",
+    "items": [
+      {
+        "productId": "f2d8b9b6-2d7b-4f2c-ae05-2c1f88d75c11",
+        "name": "Gas xám Petro",
+        "price": 350000,
+        "unitPrice": 350000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 350000
+      },
+      {
+        "productId": "c1a0d04d-3f10-4e8a-a6d4-4c173b690b12",
+        "name": "Gas xanh",
+        "price": 315000,
+        "unitPrice": 315000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 315000
+      },
+      {
+        "productId": "e3b0706a-5795-4e55-bafd-50f16bf4434b",
+        "name": "Đường",
+        "price": 20000,
+        "unitPrice": 20000,
+        "isAddon": true,
+        "source": "discount",
+        "quantity": 1,
+        "lineTotal": 20000
+      }
+    ],
+    "total": 685000,
+    "createdAt": "2026-03-06T03:30:42.423Z"
+  },
+  {
+    "id": "de49b826-a36c-4b78-b115-2f7fe6289ce5",
+    "customerId": "6eaf10c0-8b4f-4b2a-9c22-2f5c3b0a6222",
+    "customerName": "Trần Thị Bình",
+    "customerPhone": "0987654321",
+    "customerAddress": "88 Lê Lợi, Quận 3, TP.HCM",
+    "staffId": "a1b2c3d4-1111-4aaa-8bbb-111111111111",
+    "staffName": "Nguyen Van Sale",
+    "staffPhone": "0901002003",
+    "note": "",
+    "items": [
+      {
+        "productId": "f2d8b9b6-2d7b-4f2c-ae05-2c1f88d75c11",
+        "name": "Gas xám Petro",
+        "price": 350000,
+        "unitPrice": 350000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 350000
+      }
+    ],
+    "total": 350000,
+    "createdAt": "2026-03-06T03:28:35.570Z"
+  },
+  {
+    "id": "2b70cbaa-8d59-4c2f-8664-41d73ded75ef",
+    "customerId": "b5d0c6e2-1d1a-4c3f-8a1e-0c1c6fb7f111",
+    "customerName": "Nguyễn Văn An",
+    "customerPhone": "0912345678",
+    "customerAddress": "12 Nguyễn Trãi, Quận 1, TP.HCM",
+    "staffId": "a1b2c3d4-1111-4aaa-8bbb-111111111111",
+    "staffName": "Nguyen Van Sale",
+    "staffPhone": "0901002003",
+    "note": "",
+    "items": [
+      {
+        "productId": "f2d8b9b6-2d7b-4f2c-ae05-2c1f88d75c11",
+        "name": "Gas xám Petro",
+        "price": 350000,
+        "unitPrice": 350000,
+        "isAddon": false,
+        "source": "product",
+        "quantity": 1,
+        "lineTotal": 350000
+      }
+    ],
+    "total": 350000,
+    "createdAt": "2026-03-06T03:28:21.626Z"
+  }
+]

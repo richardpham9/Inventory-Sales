@@ -1,0 +1,16 @@
+[
+  {
+    "id": "a1b2c3d4-1111-4aaa-8bbb-111111111111",
+    "name": "Nguyen Van Sale",
+    "phone": "0901002003",
+    "createdAt": "2026-02-21T09:00:00.000Z",
+    "updatedAt": "2026-02-21T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-2222-4aaa-8bbb-222222222222",
+    "name": "Tran Thi Cashier",
+    "phone": "0904005006",
+    "createdAt": "2026-02-21T09:10:00.000Z",
+    "updatedAt": "2026-02-21T09:10:00.000Z"
+  }
+]
